@@ -1678,5 +1678,14 @@
  "Code": "Κώδικας",
  "Chart made by the code": "Γράφημα από τον κώδικα",
  "Stopped: it took too long.": "Σταμάτησε: άργησε πολύ.",
- "Could not start Python.": "Δεν ήταν δυνατή η εκκίνηση του Python."
+ "Could not start Python.": "Δεν ήταν δυνατή η εκκίνηση του Python.",
+ "Mini app, made by OkAI": "Mini εφαρμογή, φτιαγμένη από το OkAI",
+ "Full screen": "Πλήρης οθόνη",
+ "Mini app made by OkAI": "Mini εφαρμογή από το OkAI",
+ "Mini app": "Mini εφαρμογή",
+ "Saved as a tool: {0}": "Αποθηκεύτηκε ως εργαλείο: {0}",
+ "Tools": "Εργαλεία",
+ "OkAI tools": "Εργαλεία του OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Μικρά προγράμματα που έφτιαξε το OkAI για σένα και μπορεί να ξαναχρησιμοποιήσει. Μένουν σε αυτό το κινητό.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Τίποτα ακόμα. Ζήτα από το OkAI να σου φτιάξει ένα εργαλείο, π.χ. «φτιάξε ένα εργαλείο που μετατρέπει τους βαθμούς σε ποσοστό»."
 }

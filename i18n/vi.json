@@ -1678,5 +1678,14 @@
  "Code": "Mã",
  "Chart made by the code": "Biểu đồ do mã tạo ra",
  "Stopped: it took too long.": "Đã dừng: chạy quá lâu.",
- "Could not start Python.": "Không thể khởi động Python."
+ "Could not start Python.": "Không thể khởi động Python.",
+ "Mini app, made by OkAI": "Mini app, do OkAI tạo",
+ "Full screen": "Toàn màn hình",
+ "Mini app made by OkAI": "Mini app do OkAI tạo",
+ "Mini app": "Mini app",
+ "Saved as a tool: {0}": "Đã lưu thành công cụ: {0}",
+ "Tools": "Công cụ",
+ "OkAI tools": "Công cụ của OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Những chương trình nhỏ OkAI làm cho bạn và có thể dùng lại. Chúng chỉ nằm trên điện thoại này.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Chưa có gì. Nhờ OkAI làm cho bạn một công cụ, ví dụ “làm công cụ đổi điểm sang phần trăm”."
 }

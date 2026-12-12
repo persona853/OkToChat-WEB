@@ -1678,5 +1678,14 @@
  "Code": "Kod",
  "Chart made by the code": "Carta yang dibuat oleh kod",
  "Stopped: it took too long.": "Dihentikan: terlalu lama.",
- "Could not start Python.": "Tidak dapat memulakan Python."
+ "Could not start Python.": "Tidak dapat memulakan Python.",
+ "Mini app, made by OkAI": "Mini app, dibuat oleh OkAI",
+ "Full screen": "Skrin penuh",
+ "Mini app made by OkAI": "Mini app dibuat oleh OkAI",
+ "Mini app": "Mini app",
+ "Saved as a tool: {0}": "Disimpan sebagai alat: {0}",
+ "Tools": "Alat",
+ "OkAI tools": "Alat OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Program kecil yang OkAI buat untuk anda dan boleh diguna semula. Semuanya kekal dalam telefon ini.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Belum ada lagi. Minta OkAI buatkan alat, contohnya “buat alat yang tukar markah kepada peratus”."
 }

@@ -1678,5 +1678,14 @@
  "Code": "קוד",
  "Chart made by the code": "תרשים שנוצר מהקוד",
  "Stopped: it took too long.": "נעצר: זה לקח יותר מדי זמן.",
- "Could not start Python.": "לא הצלחנו להפעיל את Python."
+ "Could not start Python.": "לא הצלחנו להפעיל את Python.",
+ "Mini app, made by OkAI": "מיני־אפליקציה, נבנתה על ידי OkAI",
+ "Full screen": "מסך מלא",
+ "Mini app made by OkAI": "מיני־אפליקציה מאת OkAI",
+ "Mini app": "מיני־אפליקציה",
+ "Saved as a tool: {0}": "נשמר ככלי: {0}",
+ "Tools": "כלים",
+ "OkAI tools": "הכלים של OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "תוכנות קטנות ש־OkAI בנה בשבילך ויכול להשתמש בהן שוב. הן נשארות בטלפון הזה.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "עדיין אין. בקש מ־OkAI לבנות לך כלי, למשל “תבנה כלי שממיר ציונים לאחוזים”."
 }

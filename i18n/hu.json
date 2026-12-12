@@ -1678,5 +1678,14 @@
  "Code": "Kód",
  "Chart made by the code": "A kód által készített diagram",
  "Stopped: it took too long.": "Leállítva: túl sokáig tartott.",
- "Could not start Python.": "Nem sikerült elindítani a Pythont."
+ "Could not start Python.": "Nem sikerült elindítani a Pythont.",
+ "Mini app, made by OkAI": "Miniapp, az OkAI készítette",
+ "Full screen": "Teljes képernyő",
+ "Mini app made by OkAI": "Az OkAI által készített miniapp",
+ "Mini app": "Miniapp",
+ "Saved as a tool: {0}": "Eszközként mentve: {0}",
+ "Tools": "Eszközök",
+ "OkAI tools": "OkAI-eszközök",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Kis programok, amiket az OkAI készített neked, és újra tud használni. Ezen a telefonon maradnak.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Még nincs egy sem. Kérd meg az OkAI-t, hogy készítsen neked egy eszközt, például: „készíts egy eszközt, ami százalékra váltja a jegyeket”."
 }

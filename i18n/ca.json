@@ -1678,5 +1678,14 @@
  "Code": "Codi",
  "Chart made by the code": "Gràfic fet pel codi",
  "Stopped: it took too long.": "Aturat: trigava massa.",
- "Could not start Python.": "No s'ha pogut iniciar Python."
+ "Could not start Python.": "No s'ha pogut iniciar Python.",
+ "Mini app, made by OkAI": "Mini app, feta per OkAI",
+ "Full screen": "Pantalla completa",
+ "Mini app made by OkAI": "Mini app feta per OkAI",
+ "Mini app": "Mini app",
+ "Saved as a tool: {0}": "Desat com a eina: {0}",
+ "Tools": "Eines",
+ "OkAI tools": "Eines d'OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Petits programes que OkAI ha fet per a tu i pot tornar a fer servir. Es queden en aquest telèfon.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Encara res. Demana a OkAI que et faci una eina, com ara «fes una eina que converteixi notes en percentatge»."
 }

@@ -1678,5 +1678,14 @@
  "Code": "Kod",
  "Chart made by the code": "Diagram gjort av koden",
  "Stopped: it took too long.": "Stoppad: det tog för lång tid.",
- "Could not start Python.": "Kunde inte starta Python."
+ "Could not start Python.": "Kunde inte starta Python.",
+ "Mini app, made by OkAI": "Miniapp, gjord av OkAI",
+ "Full screen": "Helskärm",
+ "Mini app made by OkAI": "Miniapp gjord av OkAI",
+ "Mini app": "Miniapp",
+ "Saved as a tool: {0}": "Sparat som verktyg: {0}",
+ "Tools": "Verktyg",
+ "OkAI tools": "OkAI-verktyg",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Små program som OkAI gjort åt dig och kan använda igen. De stannar på den här telefonen.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Inga än. Be OkAI göra ett verktyg åt dig, typ ”gör ett verktyg som räknar om betyg till procent”."
 }

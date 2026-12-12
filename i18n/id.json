@@ -1678,5 +1678,14 @@
  "Code": "Kode",
  "Chart made by the code": "Grafik dari kode",
  "Stopped: it took too long.": "Dihentikan: terlalu lama.",
- "Could not start Python.": "Gagal menjalankan Python."
+ "Could not start Python.": "Gagal menjalankan Python.",
+ "Mini app, made by OkAI": "Mini app, buatan OkAI",
+ "Full screen": "Layar penuh",
+ "Mini app made by OkAI": "Mini app buatan OkAI",
+ "Mini app": "Mini app",
+ "Saved as a tool: {0}": "Disimpan sebagai alat: {0}",
+ "Tools": "Alat",
+ "OkAI tools": "Alat OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Program kecil yang dibuat OkAI untukmu dan bisa dipakai lagi. Semuanya tetap di HP ini.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Belum ada. Minta OkAI bikin alat untukmu, misalnya “bikin alat yang mengubah nilai jadi persen”."
 }

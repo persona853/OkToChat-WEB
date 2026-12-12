@@ -1678,5 +1678,14 @@
  "Code": "ਕੋਡ",
  "Chart made by the code": "ਕੋਡ ਨਾਲ ਬਣਿਆ ਚਾਰਟ",
  "Stopped: it took too long.": "ਰੋਕ ਦਿੱਤਾ: ਬਹੁਤ ਸਮਾਂ ਲੱਗ ਰਿਹਾ ਸੀ।",
- "Could not start Python.": "Python ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ।"
+ "Could not start Python.": "Python ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ।",
+ "Mini app, made by OkAI": "ਮਿੰਨੀ ਐਪ, OkAI ਵੱਲੋਂ ਬਣਾਈ",
+ "Full screen": "ਪੂਰੀ ਸਕ੍ਰੀਨ",
+ "Mini app made by OkAI": "OkAI ਵੱਲੋਂ ਬਣਾਈ ਮਿੰਨੀ ਐਪ",
+ "Mini app": "ਮਿੰਨੀ ਐਪ",
+ "Saved as a tool: {0}": "ਟੂਲ ਵਜੋਂ ਸੇਵ ਹੋਇਆ: {0}",
+ "Tools": "ਟੂਲ",
+ "OkAI tools": "OkAI ਟੂਲ",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "ਛੋਟੇ ਪ੍ਰੋਗਰਾਮ ਜੋ OkAI ਨੇ ਤੁਹਾਡੇ ਲਈ ਬਣਾਏ ਅਤੇ ਦੁਬਾਰਾ ਵਰਤ ਸਕਦਾ ਹੈ। ਇਹ ਇਸੇ ਫ਼ੋਨ ਤੇ ਰਹਿੰਦੇ ਹਨ।",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ਅਜੇ ਕੁਝ ਨਹੀਂ। OkAI ਨੂੰ ਕੋਈ ਟੂਲ ਬਣਾਉਣ ਲਈ ਕਹੋ, ਜਿਵੇਂ “ਇੱਕ ਟੂਲ ਬਣਾ ਜੋ ਨੰਬਰਾਂ ਨੂੰ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਬਦਲੇ”।"
 }

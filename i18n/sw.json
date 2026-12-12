@@ -1678,5 +1678,14 @@
  "Code": "Msimbo",
  "Chart made by the code": "Chati iliyotengenezwa na msimbo",
  "Stopped: it took too long.": "Imesimamishwa: ilichukua muda mrefu sana.",
- "Could not start Python.": "Imeshindwa kuanzisha Python."
+ "Could not start Python.": "Imeshindwa kuanzisha Python.",
+ "Mini app, made by OkAI": "Programu ndogo, imetengenezwa na OkAI",
+ "Full screen": "Skrini nzima",
+ "Mini app made by OkAI": "Programu ndogo iliyotengenezwa na OkAI",
+ "Mini app": "Programu ndogo",
+ "Saved as a tool: {0}": "Imehifadhiwa kama zana: {0}",
+ "Tools": "Zana",
+ "OkAI tools": "Zana za OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Programu ndogo ambazo OkAI imekutengenezea na inaweza kuzitumia tena. Zinabaki kwenye simu hii.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Bado hakuna. Mwombe OkAI akutengenezee zana, kama “tengeneza zana inayobadilisha alama kuwa asilimia”."
 }

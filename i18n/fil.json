@@ -1678,5 +1678,14 @@
  "Code": "Code",
  "Chart made by the code": "Chart na gawa ng code",
  "Stopped: it took too long.": "Itinigil: masyadong natagalan.",
- "Could not start Python.": "Hindi masimulan ang Python."
+ "Could not start Python.": "Hindi masimulan ang Python.",
+ "Mini app, made by OkAI": "Mini app, gawa ng OkAI",
+ "Full screen": "Full screen",
+ "Mini app made by OkAI": "Mini app na gawa ng OkAI",
+ "Mini app": "Mini app",
+ "Saved as a tool: {0}": "Na-save bilang tool: {0}",
+ "Tools": "Mga tool",
+ "OkAI tools": "Mga tool ng OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Maliliit na program na ginawa ng OkAI para sa iyo at puwede niyang gamitin ulit. Nasa phone na ito lang sila.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Wala pa. Magpagawa kay OkAI ng tool, gaya ng “gumawa ka ng tool na nagko-convert ng grade sa percent”."
 }

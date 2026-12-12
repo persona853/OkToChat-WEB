@@ -1678,5 +1678,14 @@
  "Code": "Kod",
  "Chart made by the code": "Grafikon napravljen kodom",
  "Stopped: it took too long.": "Zaustavljeno: trajalo je predugo.",
- "Could not start Python.": "Nije moguće pokrenuti Python."
+ "Could not start Python.": "Nije moguće pokrenuti Python.",
+ "Mini app, made by OkAI": "Mini aplikacija, napravio ju je OkAI",
+ "Full screen": "Cijeli zaslon",
+ "Mini app made by OkAI": "Mini aplikacija od OkAI",
+ "Mini app": "Mini aplikacija",
+ "Saved as a tool: {0}": "Spremljeno kao alat: {0}",
+ "Tools": "Alati",
+ "OkAI tools": "OkAI alati",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Mali programi koje je OkAI napravio za tebe i može ih ponovno koristiti. Ostaju na ovom mobitelu.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Još ništa. Zamoli OkAI da ti napravi alat, recimo „napravi alat koji pretvara ocjene u postotke“."
 }

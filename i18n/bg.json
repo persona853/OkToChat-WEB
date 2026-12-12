@@ -1678,5 +1678,14 @@
  "Code": "Код",
  "Chart made by the code": "Графика, направена от кода",
  "Stopped: it took too long.": "Спряно: отне твърде много време.",
- "Could not start Python.": "Python не можа да стартира."
+ "Could not start Python.": "Python не можа да стартира.",
+ "Mini app, made by OkAI": "Мини приложение, направено от OkAI",
+ "Full screen": "Цял екран",
+ "Mini app made by OkAI": "Мини приложение от OkAI",
+ "Mini app": "Мини приложение",
+ "Saved as a tool: {0}": "Запазено като инструмент: {0}",
+ "Tools": "Инструменти",
+ "OkAI tools": "Инструменти на OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Малки програми, които OkAI е направил за теб и може да използва пак. Остават на този телефон.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Още няма. Помоли OkAI да ти направи инструмент, например „направи инструмент, който превръща оценки в проценти“."
 }

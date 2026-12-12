@@ -1678,5 +1678,14 @@
  "Code": "코드",
  "Chart made by the code": "코드로 만든 차트",
  "Stopped: it took too long.": "중지됨: 너무 오래 걸렸어요.",
- "Could not start Python.": "Python을 시작할 수 없어요."
+ "Could not start Python.": "Python을 시작할 수 없어요.",
+ "Mini app, made by OkAI": "미니 앱, OkAI가 만듦",
+ "Full screen": "전체 화면",
+ "Mini app made by OkAI": "OkAI가 만든 미니 앱",
+ "Mini app": "미니 앱",
+ "Saved as a tool: {0}": "도구로 저장됨: {0}",
+ "Tools": "도구",
+ "OkAI tools": "OkAI 도구",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "OkAI가 만들어 주고 다시 쓸 수 있는 작은 프로그램이에요. 이 휴대폰에만 저장돼요.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "아직 없어요. OkAI에게 도구를 만들어 달라고 해 보세요. 예: “성적을 퍼센트로 바꿔 주는 도구 만들어 줘”"
 }

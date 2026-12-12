@@ -1678,5 +1678,14 @@
  "Code": "Kód",
  "Chart made by the code": "Graf vytvořený kódem",
  "Stopped: it took too long.": "Zastaveno: trvalo to moc dlouho.",
- "Could not start Python.": "Python se nepodařilo spustit."
+ "Could not start Python.": "Python se nepodařilo spustit.",
+ "Mini app, made by OkAI": "Mini aplikace, vytvořil ji OkAI",
+ "Full screen": "Celá obrazovka",
+ "Mini app made by OkAI": "Mini aplikace od OkAI",
+ "Mini app": "Mini aplikace",
+ "Saved as a tool: {0}": "Uloženo jako nástroj: {0}",
+ "Tools": "Nástroje",
+ "OkAI tools": "Nástroje OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "Malé programy, které ti OkAI vytvořil a může je znovu použít. Zůstávají v tomhle telefonu.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Zatím nic. Požádej OkAI, ať ti udělá nástroj, třeba „udělej nástroj, který převádí známky na procenta“."
 }

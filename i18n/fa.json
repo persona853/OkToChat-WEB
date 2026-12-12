@@ -1678,5 +1678,14 @@
  "Code": "کد",
  "Chart made by the code": "نمودار ساخته‌شده با کد",
  "Stopped: it took too long.": "متوقف شد: خیلی طول کشید.",
- "Could not start Python.": "Python اجرا نشد."
+ "Could not start Python.": "Python اجرا نشد.",
+ "Mini app, made by OkAI": "مینی‌اپ، ساخته‌ی OkAI",
+ "Full screen": "تمام‌صفحه",
+ "Mini app made by OkAI": "مینی‌اپ ساخته‌ی OkAI",
+ "Mini app": "مینی‌اپ",
+ "Saved as a tool: {0}": "به‌عنوان ابزار ذخیره شد: {0}",
+ "Tools": "ابزارها",
+ "OkAI tools": "ابزارهای OkAI",
+ "Little programs OkAI made for you and can reuse. They stay on this phone.": "برنامه‌های کوچکی که OkAI برایت ساخته و می‌تواند دوباره از آن‌ها استفاده کند. روی همین گوشی می‌مانند.",
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "هنوز چیزی نیست. از OkAI بخواه برایت یک ابزار بسازد، مثلاً «یک ابزار بساز که نمره‌ها را به درصد تبدیل کند»."
 }
