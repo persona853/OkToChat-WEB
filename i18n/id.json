@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Tahunan {0}",
  "2 months free compared with paying monthly": "Gratis 2 bulan dibanding bayar bulanan",
  "Gift sent. {0} has Plus for a month": "Hadiah terkirim. {0} dapat Plus selama sebulan",
- "{0} gave you a month of OkToChat Plus": "{0} menghadiahkanmu sebulan OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} menghadiahkanmu sebulan OkToChat Plus",
+ "Running Python on your phone...": "Menjalankan Python di ponselmu...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Menyiapkan Python (sekitar 10 MB, hanya pertama kali)...",
+ "Ran on your phone": "Dijalankan di ponselmu",
+ "Code": "Kode",
+ "Chart made by the code": "Grafik dari kode",
+ "Stopped: it took too long.": "Dihentikan: terlalu lama.",
+ "Could not start Python.": "Gagal menjalankan Python."
 }

@@ -1671,5 +1671,12 @@
  "Yearly {0}": "سالانه {0}",
  "2 months free compared with paying monthly": "۲ ماه رایگان نسبت به پرداخت ماهانه",
  "Gift sent. {0} has Plus for a month": "هدیه فرستاده شد. {0} یک ماه Plus دارد",
- "{0} gave you a month of OkToChat Plus": "{0} یک ماه OkToChat Plus به تو هدیه داد"
+ "{0} gave you a month of OkToChat Plus": "{0} یک ماه OkToChat Plus به تو هدیه داد",
+ "Running Python on your phone...": "در حال اجرای Python روی گوشی‌ات...",
+ "Getting Python ready (about 10 MB, only the first time)...": "در حال آماده‌سازی Python (حدود ۱۰ مگابایت، فقط بار اول)...",
+ "Ran on your phone": "روی گوشی‌ات اجرا شد",
+ "Code": "کد",
+ "Chart made by the code": "نمودار ساخته‌شده با کد",
+ "Stopped: it took too long.": "متوقف شد: خیلی طول کشید.",
+ "Could not start Python.": "Python اجرا نشد."
 }

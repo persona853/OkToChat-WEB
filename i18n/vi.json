@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Hàng năm {0}",
  "2 months free compared with paying monthly": "Miễn phí 2 tháng so với trả theo tháng",
  "Gift sent. {0} has Plus for a month": "Đã gửi quà. {0} có Plus trong một tháng",
- "{0} gave you a month of OkToChat Plus": "{0} đã tặng bạn một tháng OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} đã tặng bạn một tháng OkToChat Plus",
+ "Running Python on your phone...": "Đang chạy Python trên điện thoại của bạn...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Đang chuẩn bị Python (khoảng 10 MB, chỉ lần đầu)...",
+ "Ran on your phone": "Đã chạy trên điện thoại của bạn",
+ "Code": "Mã",
+ "Chart made by the code": "Biểu đồ do mã tạo ra",
+ "Stopped: it took too long.": "Đã dừng: chạy quá lâu.",
+ "Could not start Python.": "Không thể khởi động Python."
 }

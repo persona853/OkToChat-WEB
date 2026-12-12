@@ -1671,5 +1671,12 @@
  "Yearly {0}": "বার্ষিক {0}",
  "2 months free compared with paying monthly": "মাসে মাসে দেওয়ার চেয়ে ২ মাস ফ্রি",
  "Gift sent. {0} has Plus for a month": "উপহার পাঠানো হয়েছে। {0} এক মাসের জন্য Plus পেলেন",
- "{0} gave you a month of OkToChat Plus": "{0} আপনাকে এক মাসের OkToChat Plus উপহার দিয়েছেন"
+ "{0} gave you a month of OkToChat Plus": "{0} আপনাকে এক মাসের OkToChat Plus উপহার দিয়েছেন",
+ "Running Python on your phone...": "আপনার ফোনে Python চলছে...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Python তৈরি হচ্ছে (প্রায় 10 MB, শুধু প্রথমবার)...",
+ "Ran on your phone": "আপনার ফোনে চলেছে",
+ "Code": "কোড",
+ "Chart made by the code": "কোডে বানানো চার্ট",
+ "Stopped: it took too long.": "থামানো হয়েছে: অনেক সময় লাগছিল।",
+ "Could not start Python.": "Python চালু করা যায়নি।"
 }

@@ -1671,5 +1671,12 @@
  "Yearly {0}": "שנתי {0}",
  "2 months free compared with paying monthly": "חודשיים חינם לעומת תשלום חודשי",
  "Gift sent. {0} has Plus for a month": "המתנה נשלחה. ל-{0} יש Plus לחודש",
- "{0} gave you a month of OkToChat Plus": "{0} נתן לך חודש של OkToChat Plus במתנה"
+ "{0} gave you a month of OkToChat Plus": "{0} נתן לך חודש של OkToChat Plus במתנה",
+ "Running Python on your phone...": "מריץ Python בטלפון שלך...",
+ "Getting Python ready (about 10 MB, only the first time)...": "מכין את Python (בערך 10 MB, רק בפעם הראשונה)...",
+ "Ran on your phone": "רץ בטלפון שלך",
+ "Code": "קוד",
+ "Chart made by the code": "תרשים שנוצר מהקוד",
+ "Stopped: it took too long.": "נעצר: זה לקח יותר מדי זמן.",
+ "Could not start Python.": "לא הצלחנו להפעיל את Python."
 }

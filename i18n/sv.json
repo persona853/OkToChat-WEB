@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Årsvis {0}",
  "2 months free compared with paying monthly": "2 månader gratis jämfört med att betala varje månad",
  "Gift sent. {0} has Plus for a month": "Presenten är skickad. {0} har Plus i en månad",
- "{0} gave you a month of OkToChat Plus": "{0} gav dig en månad OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} gav dig en månad OkToChat Plus",
+ "Running Python on your phone...": "Kör Python på din telefon...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Gör Python redo (cirka 10 MB, bara första gången)...",
+ "Ran on your phone": "Kördes på din telefon",
+ "Code": "Kod",
+ "Chart made by the code": "Diagram gjort av koden",
+ "Stopped: it took too long.": "Stoppad: det tog för lång tid.",
+ "Could not start Python.": "Kunde inte starta Python."
 }

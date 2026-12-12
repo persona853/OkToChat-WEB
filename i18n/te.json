@@ -1671,5 +1671,12 @@
  "Yearly {0}": "వార్షిక {0}",
  "2 months free compared with paying monthly": "నెలనెలా చెల్లించడం కంటే 2 నెలలు ఉచితం",
  "Gift sent. {0} has Plus for a month": "బహుమతి పంపబడింది. {0} కి ఒక నెల Plus వచ్చింది",
- "{0} gave you a month of OkToChat Plus": "{0} మీకు ఒక నెల OkToChat Plus బహుమతిగా ఇచ్చారు"
+ "{0} gave you a month of OkToChat Plus": "{0} మీకు ఒక నెల OkToChat Plus బహుమతిగా ఇచ్చారు",
+ "Running Python on your phone...": "మీ ఫోన్‌లో Python నడుస్తోంది...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Python సిద్ధమవుతోంది (సుమారు 10 MB, మొదటిసారి మాత్రమే)...",
+ "Ran on your phone": "మీ ఫోన్‌లో నడిచింది",
+ "Code": "కోడ్",
+ "Chart made by the code": "కోడ్ తయారుచేసిన చార్ట్",
+ "Stopped: it took too long.": "ఆపేశాం: చాలా సమయం పట్టింది.",
+ "Could not start Python.": "Pythonని ప్రారంభించలేకపోయాం."
 }

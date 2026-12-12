@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Godišnje {0}",
  "2 months free compared with paying monthly": "2 mjeseca besplatno u odnosu na mjesečno plaćanje",
  "Gift sent. {0} has Plus for a month": "Poklon je poslan. {0} ima Plus mjesec dana",
- "{0} gave you a month of OkToChat Plus": "{0} ti poklanja mjesec OkToChat Plusa"
+ "{0} gave you a month of OkToChat Plus": "{0} ti poklanja mjesec OkToChat Plusa",
+ "Running Python on your phone...": "Pokrećem Python na tvom mobitelu...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Pripremam Python (oko 10 MB, samo prvi put)...",
+ "Ran on your phone": "Pokrenuto na tvom mobitelu",
+ "Code": "Kod",
+ "Chart made by the code": "Grafikon napravljen kodom",
+ "Stopped: it took too long.": "Zaustavljeno: trajalo je predugo.",
+ "Could not start Python.": "Nije moguće pokrenuti Python."
 }

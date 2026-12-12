@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Éves {0}",
  "2 months free compared with paying monthly": "2 hónap ingyen a havi fizetéshez képest",
  "Gift sent. {0} has Plus for a month": "Ajándék elküldve. {0} egy hónapra megkapta a Plust",
- "{0} gave you a month of OkToChat Plus": "{0} egy hónap OkToChat Plust ajándékozott neked"
+ "{0} gave you a month of OkToChat Plus": "{0} egy hónap OkToChat Plust ajándékozott neked",
+ "Running Python on your phone...": "Python fut a telefonodon...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Python előkészítése (kb. 10 MB, csak először)...",
+ "Ran on your phone": "A telefonodon futott",
+ "Code": "Kód",
+ "Chart made by the code": "A kód által készített diagram",
+ "Stopped: it took too long.": "Leállítva: túl sokáig tartott.",
+ "Could not start Python.": "Nem sikerült elindítani a Pythont."
 }

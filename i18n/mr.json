@@ -1671,5 +1671,12 @@
  "Yearly {0}": "वार्षिक {0}",
  "2 months free compared with paying monthly": "दर महिन्याला भरण्यापेक्षा 2 महिने मोफत",
  "Gift sent. {0} has Plus for a month": "भेट पाठवली. {0} ला एका महिन्यासाठी Plus मिळाले",
- "{0} gave you a month of OkToChat Plus": "{0} यांनी तुम्हाला एका महिन्याचे OkToChat Plus भेट दिले"
+ "{0} gave you a month of OkToChat Plus": "{0} यांनी तुम्हाला एका महिन्याचे OkToChat Plus भेट दिले",
+ "Running Python on your phone...": "तुमच्या फोनवर Python चालू आहे...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Python तयार होत आहे (सुमारे 10 MB, फक्त पहिल्यांदा)...",
+ "Ran on your phone": "तुमच्या फोनवर चालले",
+ "Code": "कोड",
+ "Chart made by the code": "कोडने बनवलेला चार्ट",
+ "Stopped: it took too long.": "थांबवले: खूप वेळ लागत होता.",
+ "Could not start Python.": "Python सुरू करता आला नाही."
 }

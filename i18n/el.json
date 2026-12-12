@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Ετήσια {0}",
  "2 months free compared with paying monthly": "2 μήνες δωρεάν σε σχέση με τη μηνιαία πληρωμή",
  "Gift sent. {0} has Plus for a month": "Το δώρο στάλθηκε. Ο χρήστης {0} έχει Plus για έναν μήνα",
- "{0} gave you a month of OkToChat Plus": "Ο χρήστης {0} σου χάρισε έναν μήνα OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "Ο χρήστης {0} σου χάρισε έναν μήνα OkToChat Plus",
+ "Running Python on your phone...": "Το Python τρέχει στο κινητό σου...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Ετοιμάζεται το Python (περίπου 10 MB, μόνο την πρώτη φορά)...",
+ "Ran on your phone": "Έτρεξε στο κινητό σου",
+ "Code": "Κώδικας",
+ "Chart made by the code": "Γράφημα από τον κώδικα",
+ "Stopped: it took too long.": "Σταμάτησε: άργησε πολύ.",
+ "Could not start Python.": "Δεν ήταν δυνατή η εκκίνηση του Python."
 }

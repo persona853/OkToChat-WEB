@@ -1671,5 +1671,12 @@
  "Yearly {0}": "รายปี {0}",
  "2 months free compared with paying monthly": "ฟรี 2 เดือนเมื่อเทียบกับจ่ายรายเดือน",
  "Gift sent. {0} has Plus for a month": "ส่งของขวัญแล้ว {0} ได้ Plus หนึ่งเดือน",
- "{0} gave you a month of OkToChat Plus": "{0} ให้ OkToChat Plus หนึ่งเดือนกับคุณเป็นของขวัญ"
+ "{0} gave you a month of OkToChat Plus": "{0} ให้ OkToChat Plus หนึ่งเดือนกับคุณเป็นของขวัญ",
+ "Running Python on your phone...": "กำลังรัน Python บนมือถือของคุณ...",
+ "Getting Python ready (about 10 MB, only the first time)...": "กำลังเตรียม Python (ประมาณ 10 MB เฉพาะครั้งแรก)...",
+ "Ran on your phone": "รันบนมือถือของคุณแล้ว",
+ "Code": "โค้ด",
+ "Chart made by the code": "กราฟที่สร้างจากโค้ด",
+ "Stopped: it took too long.": "หยุดแล้ว: ใช้เวลานานเกินไป",
+ "Could not start Python.": "เริ่ม Python ไม่ได้"
 }

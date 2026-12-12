@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Ročne {0}",
  "2 months free compared with paying monthly": "2 mesiace zadarmo oproti mesačnému plateniu",
  "Gift sent. {0} has Plus for a month": "Darček odoslaný. {0} má Plus na mesiac",
- "{0} gave you a month of OkToChat Plus": "{0} ti daroval mesiac OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} ti daroval mesiac OkToChat Plus",
+ "Running Python on your phone...": "Spúšťam Python na tvojom telefóne...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Pripravujem Python (asi 10 MB, len prvýkrát)...",
+ "Ran on your phone": "Spustené na tvojom telefóne",
+ "Code": "Kód",
+ "Chart made by the code": "Graf vytvorený kódom",
+ "Stopped: it took too long.": "Zastavené: trvalo to príliš dlho.",
+ "Could not start Python.": "Python sa nepodarilo spustiť."
 }

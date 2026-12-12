@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Anual {0}",
  "2 months free compared with paying monthly": "2 mesos gratis respecte a pagar cada mes",
  "Gift sent. {0} has Plus for a month": "Regal enviat. {0} té Plus durant un mes",
- "{0} gave you a month of OkToChat Plus": "{0} t'ha regalat un mes d'OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} t'ha regalat un mes d'OkToChat Plus",
+ "Running Python on your phone...": "Executant Python al teu mòbil...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Preparant Python (uns 10 MB, només la primera vegada)...",
+ "Ran on your phone": "S'ha executat al teu mòbil",
+ "Code": "Codi",
+ "Chart made by the code": "Gràfic fet pel codi",
+ "Stopped: it took too long.": "Aturat: trigava massa.",
+ "Could not start Python.": "No s'ha pogut iniciar Python."
 }

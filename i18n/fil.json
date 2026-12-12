@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Taunan {0}",
  "2 months free compared with paying monthly": "2 buwang libre kumpara sa buwanang bayad",
  "Gift sent. {0} has Plus for a month": "Naipadala ang regalo. May Plus si {0} sa loob ng isang buwan",
- "{0} gave you a month of OkToChat Plus": "Binigyan ka ni {0} ng isang buwan ng OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "Binigyan ka ni {0} ng isang buwan ng OkToChat Plus",
+ "Running Python on your phone...": "Pinapatakbo ang Python sa phone mo...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Inihahanda ang Python (mga 10 MB, unang beses lang)...",
+ "Ran on your phone": "Tumakbo sa phone mo",
+ "Code": "Code",
+ "Chart made by the code": "Chart na gawa ng code",
+ "Stopped: it took too long.": "Itinigil: masyadong natagalan.",
+ "Could not start Python.": "Hindi masimulan ang Python."
 }

@@ -1671,5 +1671,12 @@
  "Yearly {0}": "연간 {0}",
  "2 months free compared with paying monthly": "월 결제보다 2개월 무료",
  "Gift sent. {0} has Plus for a month": "선물을 보냈어요. {0} 님은 한 달 동안 Plus를 쓸 수 있어요",
- "{0} gave you a month of OkToChat Plus": "{0} 님이 OkToChat Plus 한 달을 선물했어요"
+ "{0} gave you a month of OkToChat Plus": "{0} 님이 OkToChat Plus 한 달을 선물했어요",
+ "Running Python on your phone...": "휴대폰에서 Python 실행 중...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Python 준비 중 (약 10MB, 처음 한 번만)...",
+ "Ran on your phone": "휴대폰에서 실행됨",
+ "Code": "코드",
+ "Chart made by the code": "코드로 만든 차트",
+ "Stopped: it took too long.": "중지됨: 너무 오래 걸렸어요.",
+ "Could not start Python.": "Python을 시작할 수 없어요."
 }

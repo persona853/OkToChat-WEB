@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Årlig {0}",
  "2 months free compared with paying monthly": "2 måneder gratis i forhold til at betale månedligt",
  "Gift sent. {0} has Plus for a month": "Gaven er sendt. {0} har Plus i en måned",
- "{0} gave you a month of OkToChat Plus": "{0} gav dig en måned med OkToChat Plus"
+ "{0} gave you a month of OkToChat Plus": "{0} gav dig en måned med OkToChat Plus",
+ "Running Python on your phone...": "Kører Python på din telefon...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Gør Python klar (ca. 10 MB, kun første gang)...",
+ "Ran on your phone": "Kørt på din telefon",
+ "Code": "Kode",
+ "Chart made by the code": "Diagram lavet af koden",
+ "Stopped: it took too long.": "Stoppet: det tog for lang tid.",
+ "Could not start Python.": "Kunne ikke starte Python."
 }

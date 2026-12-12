@@ -1671,5 +1671,12 @@
  "Yearly {0}": "Vuosittain {0}",
  "2 months free compared with paying monthly": "2 kuukautta ilmaiseksi kuukausimaksuun verrattuna",
  "Gift sent. {0} has Plus for a month": "Lahja lähetetty. {0} sai Plussan kuukaudeksi",
- "{0} gave you a month of OkToChat Plus": "{0} antoi sinulle kuukauden OkToChat Plussaa"
+ "{0} gave you a month of OkToChat Plus": "{0} antoi sinulle kuukauden OkToChat Plussaa",
+ "Running Python on your phone...": "Python käynnissä puhelimessasi...",
+ "Getting Python ready (about 10 MB, only the first time)...": "Valmistellaan Pythonia (noin 10 Mt, vain ensimmäisellä kerralla)...",
+ "Ran on your phone": "Ajettu puhelimessasi",
+ "Code": "Koodi",
+ "Chart made by the code": "Koodin tekemä kaavio",
+ "Stopped: it took too long.": "Pysäytetty: kesti liian kauan.",
+ "Could not start Python.": "Pythonia ei voitu käynnistää."
 }
