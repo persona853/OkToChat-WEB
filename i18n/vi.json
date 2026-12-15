@@ -1687,5 +1687,9 @@
  "Tools": "Công cụ",
  "OkAI tools": "Công cụ của OkAI",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Những chương trình nhỏ OkAI làm cho bạn và có thể dùng lại. Chúng chỉ nằm trên điện thoại này.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Chưa có gì. Nhờ OkAI làm cho bạn một công cụ, ví dụ “làm công cụ đổi điểm sang phần trăm”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Chưa có gì. Nhờ OkAI làm cho bạn một công cụ, ví dụ “làm công cụ đổi điểm sang phần trăm”.",
+ "Thought for {0}s": "Đã suy nghĩ {0} giây",
+ "Thoughts": "Suy nghĩ",
+ "Songs from Creative Commons search cannot be shared yet": "Chưa thể chia sẻ bài hát từ tìm kiếm Creative Commons",
+ "Stop and close the player": "Dừng và đóng trình phát"
 }

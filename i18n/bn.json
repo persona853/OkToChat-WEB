@@ -1687,5 +1687,9 @@
  "Tools": "টুল",
  "OkAI tools": "OkAI টুল",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "OkAI আপনার জন্য যে ছোট ছোট প্রোগ্রাম বানিয়েছে এবং আবার ব্যবহার করতে পারে। এগুলো এই ফোনেই থাকে।",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "এখনও কিছু নেই। OkAI-কে একটা টুল বানাতে বলুন, যেমন “এমন একটা টুল বানাও যা নম্বরকে শতাংশে বদলে দেয়”।"
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "এখনও কিছু নেই। OkAI-কে একটা টুল বানাতে বলুন, যেমন “এমন একটা টুল বানাও যা নম্বরকে শতাংশে বদলে দেয়”।",
+ "Thought for {0}s": "{0} সেকেন্ড ভেবেছে",
+ "Thoughts": "ভাবনা",
+ "Songs from Creative Commons search cannot be shared yet": "Creative Commons সার্চের গান এখনও শেয়ার করা যাবে না",
+ "Stop and close the player": "থামান ও প্লেয়ার বন্ধ করুন"
 }

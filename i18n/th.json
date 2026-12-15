@@ -1687,5 +1687,9 @@
  "Tools": "เครื่องมือ",
  "OkAI tools": "เครื่องมือของ OkAI",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "โปรแกรมเล็กๆ ที่ OkAI ทำให้คุณและนำกลับมาใช้ซ้ำได้ เก็บไว้ในมือถือเครื่องนี้เท่านั้น",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ยังไม่มีเลย ลองให้ OkAI ทำเครื่องมือให้ เช่น “ทำเครื่องมือแปลงเกรดเป็นเปอร์เซ็นต์”"
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ยังไม่มีเลย ลองให้ OkAI ทำเครื่องมือให้ เช่น “ทำเครื่องมือแปลงเกรดเป็นเปอร์เซ็นต์”",
+ "Thought for {0}s": "คิดอยู่ {0} วินาที",
+ "Thoughts": "ความคิด",
+ "Songs from Creative Commons search cannot be shared yet": "ยังแชร์เพลงจากการค้นหา Creative Commons ไม่ได้",
+ "Stop and close the player": "หยุดและปิดเครื่องเล่น"
 }

@@ -1687,5 +1687,9 @@
  "Tools": "ಟೂಲ್‌ಗಳು",
  "OkAI tools": "OkAI ಟೂಲ್‌ಗಳು",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "OkAI ನಿಮಗಾಗಿ ಮಾಡಿದ, ಮತ್ತೆ ಬಳಸಬಹುದಾದ ಚಿಕ್ಕ ಪ್ರೋಗ್ರಾಂಗಳು. ಇವು ಈ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತವೆ.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ಇನ್ನೂ ಏನೂ ಇಲ್ಲ. OkAI ಗೆ ಒಂದು ಟೂಲ್ ಮಾಡಲು ಹೇಳಿ, ಉದಾಹರಣೆಗೆ “ಅಂಕಗಳನ್ನು ಶೇಕಡಾಗೆ ಬದಲಾಯಿಸುವ ಟೂಲ್ ಮಾಡು”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ಇನ್ನೂ ಏನೂ ಇಲ್ಲ. OkAI ಗೆ ಒಂದು ಟೂಲ್ ಮಾಡಲು ಹೇಳಿ, ಉದಾಹರಣೆಗೆ “ಅಂಕಗಳನ್ನು ಶೇಕಡಾಗೆ ಬದಲಾಯಿಸುವ ಟೂಲ್ ಮಾಡು”.",
+ "Thought for {0}s": "{0} ಸೆಕೆಂಡ್ ಯೋಚಿಸಿದೆ",
+ "Thoughts": "ಆಲೋಚನೆಗಳು",
+ "Songs from Creative Commons search cannot be shared yet": "Creative Commons ಹುಡುಕಾಟದ ಹಾಡುಗಳನ್ನು ಇನ್ನೂ ಹಂಚಿಕೊಳ್ಳಲು ಆಗುವುದಿಲ್ಲ",
+ "Stop and close the player": "ನಿಲ್ಲಿಸಿ ಮತ್ತು ಪ್ಲೇಯರ್ ಮುಚ್ಚಿ"
 }

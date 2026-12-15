@@ -1687,5 +1687,9 @@
  "Tools": "Alati",
  "OkAI tools": "OkAI alati",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Mali programi koje je OkAI napravio za tebe i može ih ponovno koristiti. Ostaju na ovom mobitelu.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Još ništa. Zamoli OkAI da ti napravi alat, recimo „napravi alat koji pretvara ocjene u postotke“."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Još ništa. Zamoli OkAI da ti napravi alat, recimo „napravi alat koji pretvara ocjene u postotke“.",
+ "Thought for {0}s": "Razmišljao {0} s",
+ "Thoughts": "Razmišljanja",
+ "Songs from Creative Commons search cannot be shared yet": "Pjesme iz Creative Commons pretrage još se ne mogu dijeliti",
+ "Stop and close the player": "Zaustavi i zatvori player"
 }

@@ -1687,5 +1687,9 @@
  "Tools": "כלים",
  "OkAI tools": "הכלים של OkAI",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "תוכנות קטנות ש־OkAI בנה בשבילך ויכול להשתמש בהן שוב. הן נשארות בטלפון הזה.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "עדיין אין. בקש מ־OkAI לבנות לך כלי, למשל “תבנה כלי שממיר ציונים לאחוזים”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "עדיין אין. בקש מ־OkAI לבנות לך כלי, למשל “תבנה כלי שממיר ציונים לאחוזים”.",
+ "Thought for {0}s": "חשב במשך {0} שנ׳",
+ "Thoughts": "מחשבות",
+ "Songs from Creative Commons search cannot be shared yet": "עדיין אי אפשר לשתף שירים מחיפוש Creative Commons",
+ "Stop and close the player": "לעצור ולסגור את הנגן"
 }

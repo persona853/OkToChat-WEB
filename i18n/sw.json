@@ -1687,5 +1687,9 @@
  "Tools": "Zana",
  "OkAI tools": "Zana za OkAI",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Programu ndogo ambazo OkAI imekutengenezea na inaweza kuzitumia tena. Zinabaki kwenye simu hii.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Bado hakuna. Mwombe OkAI akutengenezee zana, kama “tengeneza zana inayobadilisha alama kuwa asilimia”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Bado hakuna. Mwombe OkAI akutengenezee zana, kama “tengeneza zana inayobadilisha alama kuwa asilimia”.",
+ "Thought for {0}s": "Ilifikiri kwa sekunde {0}",
+ "Thoughts": "Mawazo",
+ "Songs from Creative Commons search cannot be shared yet": "Nyimbo kutoka utafutaji wa Creative Commons haziwezi kushirikiwa bado",
+ "Stop and close the player": "Simamisha na ufunge kicheza muziki"
 }

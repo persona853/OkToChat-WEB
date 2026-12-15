@@ -1687,5 +1687,9 @@
  "Tools": "Eines",
  "OkAI tools": "Eines d'OkAI",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Petits programes que OkAI ha fet per a tu i pot tornar a fer servir. Es queden en aquest telèfon.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Encara res. Demana a OkAI que et faci una eina, com ara «fes una eina que converteixi notes en percentatge»."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Encara res. Demana a OkAI que et faci una eina, com ara «fes una eina que converteixi notes en percentatge».",
+ "Thought for {0}s": "Ha pensat durant {0} s",
+ "Thoughts": "Raonament",
+ "Songs from Creative Commons search cannot be shared yet": "Encara no es poden compartir cançons de la cerca de Creative Commons",
+ "Stop and close the player": "Atura i tanca el reproductor"
 }

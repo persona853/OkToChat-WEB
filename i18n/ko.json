@@ -1687,5 +1687,9 @@
  "Tools": "도구",
  "OkAI tools": "OkAI 도구",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "OkAI가 만들어 주고 다시 쓸 수 있는 작은 프로그램이에요. 이 휴대폰에만 저장돼요.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "아직 없어요. OkAI에게 도구를 만들어 달라고 해 보세요. 예: “성적을 퍼센트로 바꿔 주는 도구 만들어 줘”"
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "아직 없어요. OkAI에게 도구를 만들어 달라고 해 보세요. 예: “성적을 퍼센트로 바꿔 주는 도구 만들어 줘”",
+ "Thought for {0}s": "{0}초 동안 생각함",
+ "Thoughts": "생각",
+ "Songs from Creative Commons search cannot be shared yet": "Creative Commons 검색으로 찾은 노래는 아직 공유할 수 없어요",
+ "Stop and close the player": "정지하고 플레이어 닫기"
 }

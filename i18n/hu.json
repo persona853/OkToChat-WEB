@@ -1687,5 +1687,9 @@
  "Tools": "Eszközök",
  "OkAI tools": "OkAI-eszközök",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Kis programok, amiket az OkAI készített neked, és újra tud használni. Ezen a telefonon maradnak.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Még nincs egy sem. Kérd meg az OkAI-t, hogy készítsen neked egy eszközt, például: „készíts egy eszközt, ami százalékra váltja a jegyeket”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Még nincs egy sem. Kérd meg az OkAI-t, hogy készítsen neked egy eszközt, például: „készíts egy eszközt, ami százalékra váltja a jegyeket”.",
+ "Thought for {0}s": "{0} mp-ig gondolkodott",
+ "Thoughts": "Gondolatok",
+ "Songs from Creative Commons search cannot be shared yet": "A Creative Commons-keresésből származó dalokat még nem lehet megosztani",
+ "Stop and close the player": "Leállítás és a lejátszó bezárása"
 }

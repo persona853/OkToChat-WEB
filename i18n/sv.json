@@ -1687,5 +1687,9 @@
  "Tools": "Verktyg",
  "OkAI tools": "OkAI-verktyg",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "Små program som OkAI gjort åt dig och kan använda igen. De stannar på den här telefonen.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Inga än. Be OkAI göra ett verktyg åt dig, typ ”gör ett verktyg som räknar om betyg till procent”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "Inga än. Be OkAI göra ett verktyg åt dig, typ ”gör ett verktyg som räknar om betyg till procent”.",
+ "Thought for {0}s": "Tänkte i {0} s",
+ "Thoughts": "Tankar",
+ "Songs from Creative Commons search cannot be shared yet": "Låtar från Creative Commons-sökningen kan inte delas än",
+ "Stop and close the player": "Stoppa och stäng spelaren"
 }

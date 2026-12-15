@@ -1687,5 +1687,9 @@
  "Tools": "టూల్స్",
  "OkAI tools": "OkAI టూల్స్",
  "Little programs OkAI made for you and can reuse. They stay on this phone.": "OkAI మీ కోసం తయారుచేసి, మళ్ళీ వాడుకోగల చిన్న ప్రోగ్రామ్‌లు. ఇవి ఈ ఫోన్‌లోనే ఉంటాయి.",
- "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ఇంకా ఏమీ లేవు. OkAIని ఒక టూల్ చేయమని అడగండి, ఉదాహరణకు “మార్కులను శాతంగా మార్చే టూల్ చెయ్యి”."
+ "None yet. Ask OkAI to make you a tool, like \"make a tool that converts grades to percent\".": "ఇంకా ఏమీ లేవు. OkAIని ఒక టూల్ చేయమని అడగండి, ఉదాహరణకు “మార్కులను శాతంగా మార్చే టూల్ చెయ్యి”.",
+ "Thought for {0}s": "{0} సెకన్లు ఆలోచించింది",
+ "Thoughts": "ఆలోచనలు",
+ "Songs from Creative Commons search cannot be shared yet": "Creative Commons సెర్చ్ పాటలను ఇంకా షేర్ చేయలేరు",
+ "Stop and close the player": "ఆపి ప్లేయర్‌ను మూసివేయండి"
 }
