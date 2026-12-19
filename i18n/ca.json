@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "Una de les primeres 300 persones a OkToChat",
  "GIFs": "GIF",
  "Gift wrap": "Embolica",
- "Voice": "Veu"
+ "Voice": "Veu",
+ "HELP TEST OKTOCHAT": "AJUDA A PROVAR OKTOCHAT",
+ "Found a bug or have an idea?": "Has trobat un error o tens una idea?",
+ "Tell us. Every update is built from what testers send.": "Explica-ho. Cada actualització neix del que envien els provadors.",
+ "Send feedback": "Envia comentaris",
+ "Sign in to send feedback": "Inicia sessió per enviar comentaris",
+ "What happened, or what should we add?": "Què ha passat, o què hauríem d'afegir?",
+ "Bug": "Error",
+ "Idea": "Idea",
+ "Other": "Altres",
+ "Write a few words first": "Escriu unes paraules primer",
+ "Thanks. Your feedback goes into the next updates.": "Gràcies. Els teus comentaris aniran a les properes actualitzacions.",
+ "Could not send. Check your connection.": "No s'ha pogut enviar. Comprova la connexió.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Explica'ns errors, idees o qualsevol cosa estranya. Només ho llegeix l'equip d'OkToChat."
 }

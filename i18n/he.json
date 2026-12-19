@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "אחד מ-300 האנשים הראשונים ב-OkToChat",
  "GIFs": "GIF",
  "Gift wrap": "עטיפת מתנה",
- "Voice": "קול"
+ "Voice": "קול",
+ "HELP TEST OKTOCHAT": "עזרו לבדוק את OKTOCHAT",
+ "Found a bug or have an idea?": "מצאתם באג או שיש לכם רעיון?",
+ "Tell us. Every update is built from what testers send.": "ספרו לנו. כל עדכון נבנה ממה שהבודקים שולחים.",
+ "Send feedback": "שליחת משוב",
+ "Sign in to send feedback": "התחברו כדי לשלוח משוב",
+ "What happened, or what should we add?": "מה קרה, או מה כדאי שנוסיף?",
+ "Bug": "באג",
+ "Idea": "רעיון",
+ "Other": "אחר",
+ "Write a few words first": "כתבו קודם כמה מילים",
+ "Thanks. Your feedback goes into the next updates.": "תודה. המשוב שלכם ייכנס לעדכונים הבאים.",
+ "Could not send. Check your connection.": "השליחה נכשלה. בדקו את החיבור.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "ספרו לנו על באגים, רעיונות או כל דבר שמרגיש לא נכון. רק צוות OkToChat קורא את זה."
 }

@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "หนึ่งใน 300 คนแรกบน OkToChat",
  "GIFs": "GIF",
  "Gift wrap": "ห่อของขวัญ",
- "Voice": "เสียง"
+ "Voice": "เสียง",
+ "HELP TEST OKTOCHAT": "ช่วยทดสอบ OKTOCHAT",
+ "Found a bug or have an idea?": "เจอบั๊กหรือมีไอเดียไหม",
+ "Tell us. Every update is built from what testers send.": "บอกเราได้เลย ทุกอัปเดตมาจากสิ่งที่ผู้ทดสอบส่งมา",
+ "Send feedback": "ส่งความคิดเห็น",
+ "Sign in to send feedback": "ลงชื่อเข้าใช้เพื่อส่งความคิดเห็น",
+ "What happened, or what should we add?": "เกิดอะไรขึ้น หรือเราควรเพิ่มอะไร",
+ "Bug": "บั๊ก",
+ "Idea": "ไอเดีย",
+ "Other": "อื่นๆ",
+ "Write a few words first": "เขียนสักสองสามคำก่อน",
+ "Thanks. Your feedback goes into the next updates.": "ขอบคุณ ความคิดเห็นของคุณจะอยู่ในอัปเดตถัดไป",
+ "Could not send. Check your connection.": "ส่งไม่สำเร็จ ตรวจสอบการเชื่อมต่อ",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "บอกเราเรื่องบั๊ก ไอเดีย หรืออะไรที่ดูแปลกๆ มีแค่ทีม OkToChat ที่อ่าน"
 }

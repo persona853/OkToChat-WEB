@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "Az OkToChat első 300 felhasználójának egyike",
  "GIFs": "GIF-ek",
  "Gift wrap": "Becsomagolás",
- "Voice": "Hang"
+ "Voice": "Hang",
+ "HELP TEST OKTOCHAT": "SEGÍTS TESZTELNI AZ OKTOCHATET",
+ "Found a bug or have an idea?": "Hibát találtál vagy van ötleted?",
+ "Tell us. Every update is built from what testers send.": "Mondd el. Minden frissítés a tesztelők visszajelzéseiből készül.",
+ "Send feedback": "Visszajelzés küldése",
+ "Sign in to send feedback": "Jelentkezz be a visszajelzéshez",
+ "What happened, or what should we add?": "Mi történt, vagy mit adjunk hozzá?",
+ "Bug": "Hiba",
+ "Idea": "Ötlet",
+ "Other": "Egyéb",
+ "Write a few words first": "Előbb írj pár szót",
+ "Thanks. Your feedback goes into the next updates.": "Köszönjük. A visszajelzésed bekerül a következő frissítésekbe.",
+ "Could not send. Check your connection.": "Nem sikerült elküldeni. Ellenőrizd a kapcsolatot.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Írj hibákról, ötletekről vagy bármiről, ami furcsa. Csak az OkToChat csapata olvassa."
 }

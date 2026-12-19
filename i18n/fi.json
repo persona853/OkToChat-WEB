@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "Yksi OkToChatin 300 ensimmäisestä",
  "GIFs": "GIFit",
  "Gift wrap": "Lahjapaketti",
- "Voice": "Ääni"
+ "Voice": "Ääni",
+ "HELP TEST OKTOCHAT": "AUTA TESTAAMAAN OKTOCHATIA",
+ "Found a bug or have an idea?": "Löysitkö bugin tai onko sinulla idea?",
+ "Tell us. Every update is built from what testers send.": "Kerro meille. Jokainen päivitys syntyy testaajien palautteesta.",
+ "Send feedback": "Lähetä palautetta",
+ "Sign in to send feedback": "Kirjaudu lähettääksesi palautetta",
+ "What happened, or what should we add?": "Mitä tapahtui, tai mitä meidän pitäisi lisätä?",
+ "Bug": "Bugi",
+ "Idea": "Idea",
+ "Other": "Muu",
+ "Write a few words first": "Kirjoita ensin muutama sana",
+ "Thanks. Your feedback goes into the next updates.": "Kiitos. Palautteesi päätyy seuraaviin päivityksiin.",
+ "Could not send. Check your connection.": "Lähetys epäonnistui. Tarkista yhteys.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Kerro bugeista, ideoista tai mistä tahansa oudosta. Vain OkToChat-tiimi lukee sen."
 }

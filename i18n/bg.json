@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "Един от първите 300 души в OkToChat",
  "GIFs": "GIF",
  "Gift wrap": "Опаковай",
- "Voice": "Гласово"
+ "Voice": "Гласово",
+ "HELP TEST OKTOCHAT": "ПОМОГНИ ДА ТЕСТВАМЕ OKTOCHAT",
+ "Found a bug or have an idea?": "Намери бъг или имаш идея?",
+ "Tell us. Every update is built from what testers send.": "Кажи ни. Всяка актуализация идва от това, което пращат тестерите.",
+ "Send feedback": "Изпрати отзив",
+ "Sign in to send feedback": "Влез, за да изпратиш отзив",
+ "What happened, or what should we add?": "Какво стана или какво да добавим?",
+ "Bug": "Бъг",
+ "Idea": "Идея",
+ "Other": "Друго",
+ "Write a few words first": "Първо напиши няколко думи",
+ "Thanks. Your feedback goes into the next updates.": "Благодарим. Отзивът ти отива в следващите актуализации.",
+ "Could not send. Check your connection.": "Не се изпрати. Провери връзката си.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Разкажи ни за бъгове, идеи или каквото и да не е наред. Чете го само екипът на OkToChat."
 }

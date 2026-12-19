@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "OkToChat ના પ્રથમ 300 લોકોમાંથી એક",
  "GIFs": "GIF",
  "Gift wrap": "ગિફ્ટ રેપ",
- "Voice": "વૉઇસ"
+ "Voice": "વૉઇસ",
+ "HELP TEST OKTOCHAT": "OKTOCHAT ટેસ્ટ કરવામાં મદદ કરો",
+ "Found a bug or have an idea?": "કોઈ બગ મળ્યો કે કોઈ આઇડિયા છે?",
+ "Tell us. Every update is built from what testers send.": "અમને કહો. દરેક અપડેટ ટેસ્ટર્સે મોકલેલી વાતોમાંથી બને છે.",
+ "Send feedback": "ફીડબેક મોકલો",
+ "Sign in to send feedback": "ફીડબેક મોકલવા સાઇન ઇન કરો",
+ "What happened, or what should we add?": "શું થયું, અથવા અમારે શું ઉમેરવું જોઈએ?",
+ "Bug": "બગ",
+ "Idea": "આઇડિયા",
+ "Other": "અન્ય",
+ "Write a few words first": "પહેલાં થોડા શબ્દો લખો",
+ "Thanks. Your feedback goes into the next updates.": "આભાર. તમારો ફીડબેક આગામી અપડેટમાં જશે.",
+ "Could not send. Check your connection.": "મોકલી શકાયું નહીં. તમારું કનેક્શન તપાસો.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "બગ, આઇડિયા કે કંઈ પણ અજુગતું લાગે તો કહો. ફક્ત OkToChat ટીમ જ વાંચે છે."
 }

@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "En av de första 300 personerna på OkToChat",
  "GIFs": "GIF:ar",
  "Gift wrap": "Slå in",
- "Voice": "Röst"
+ "Voice": "Röst",
+ "HELP TEST OKTOCHAT": "HJÄLP TILL ATT TESTA OKTOCHAT",
+ "Found a bug or have an idea?": "Hittat en bugg eller har en idé?",
+ "Tell us. Every update is built from what testers send.": "Berätta. Varje uppdatering bygger på det testarna skickar.",
+ "Send feedback": "Skicka feedback",
+ "Sign in to send feedback": "Logga in för att skicka feedback",
+ "What happened, or what should we add?": "Vad hände, eller vad borde vi lägga till?",
+ "Bug": "Bugg",
+ "Idea": "Idé",
+ "Other": "Annat",
+ "Write a few words first": "Skriv några ord först",
+ "Thanks. Your feedback goes into the next updates.": "Tack. Din feedback går in i nästa uppdateringar.",
+ "Could not send. Check your connection.": "Kunde inte skicka. Kontrollera anslutningen.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Berätta om buggar, idéer eller något som känns fel. Bara OkToChat-teamet läser det."
 }

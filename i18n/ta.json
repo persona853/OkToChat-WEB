@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "OkToChat-இன் முதல் 300 பேரில் ஒருவர்",
  "GIFs": "GIF",
  "Gift wrap": "பரிசு மடிப்பு",
- "Voice": "குரல்"
+ "Voice": "குரல்",
+ "HELP TEST OKTOCHAT": "OKTOCHAT சோதனையில் உதவுங்கள்",
+ "Found a bug or have an idea?": "பிழை கண்டீர்களா அல்லது யோசனை உள்ளதா?",
+ "Tell us. Every update is built from what testers send.": "எங்களிடம் சொல்லுங்கள். ஒவ்வொரு புதுப்பிப்பும் சோதனையாளர்கள் அனுப்புவதிலிருந்து உருவாகிறது.",
+ "Send feedback": "கருத்து அனுப்பு",
+ "Sign in to send feedback": "கருத்து அனுப்ப உள்நுழையவும்",
+ "What happened, or what should we add?": "என்ன நடந்தது, அல்லது நாங்கள் எதைச் சேர்க்க வேண்டும்?",
+ "Bug": "பிழை",
+ "Idea": "யோசனை",
+ "Other": "மற்றவை",
+ "Write a few words first": "முதலில் சில சொற்களை எழுதுங்கள்",
+ "Thanks. Your feedback goes into the next updates.": "நன்றி. உங்கள் கருத்து அடுத்த புதுப்பிப்புகளில் சேரும்.",
+ "Could not send. Check your connection.": "அனுப்ப முடியவில்லை. இணைப்பைச் சரிபார்க்கவும்.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "பிழைகள், யோசனைகள் அல்லது விசித்திரமாகத் தோன்றும் எதையும் சொல்லுங்கள். OkToChat குழு மட்டுமே படிக்கும்."
 }

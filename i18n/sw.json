@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "Mmoja wa watu 300 wa kwanza kwenye OkToChat",
  "GIFs": "GIF",
  "Gift wrap": "Funga zawadi",
- "Voice": "Sauti"
+ "Voice": "Sauti",
+ "HELP TEST OKTOCHAT": "SAIDIA KUJARIBU OKTOCHAT",
+ "Found a bug or have an idea?": "Umepata hitilafu au una wazo?",
+ "Tell us. Every update is built from what testers send.": "Tuambie. Kila sasisho hutokana na maoni ya wanaojaribu.",
+ "Send feedback": "Tuma maoni",
+ "Sign in to send feedback": "Ingia ili kutuma maoni",
+ "What happened, or what should we add?": "Nini kilitokea, au tuongeze nini?",
+ "Bug": "Hitilafu",
+ "Idea": "Wazo",
+ "Other": "Nyingine",
+ "Write a few words first": "Andika maneno machache kwanza",
+ "Thanks. Your feedback goes into the next updates.": "Asante. Maoni yako yataingia kwenye masasisho yajayo.",
+ "Could not send. Check your connection.": "Imeshindwa kutuma. Angalia muunganisho wako.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "Tuambie hitilafu, mawazo au chochote kisicho sawa. Timu ya OkToChat pekee ndiyo inasoma."
 }

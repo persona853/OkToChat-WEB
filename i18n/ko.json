@@ -1769,5 +1769,18 @@
  "One of the first 300 people on OkToChat": "OkToChat 최초 300명 중 한 명",
  "GIFs": "GIF",
  "Gift wrap": "선물 포장",
- "Voice": "음성"
+ "Voice": "음성",
+ "HELP TEST OKTOCHAT": "OKTOCHAT 테스트를 도와주세요",
+ "Found a bug or have an idea?": "버그를 찾았거나 아이디어가 있나요?",
+ "Tell us. Every update is built from what testers send.": "알려 주세요. 모든 업데이트는 테스터의 의견으로 만들어져요.",
+ "Send feedback": "의견 보내기",
+ "Sign in to send feedback": "의견을 보내려면 로그인하세요",
+ "What happened, or what should we add?": "무슨 일이 있었나요, 또는 무엇을 추가할까요?",
+ "Bug": "버그",
+ "Idea": "아이디어",
+ "Other": "기타",
+ "Write a few words first": "먼저 몇 마디 적어 주세요",
+ "Thanks. Your feedback goes into the next updates.": "고마워요. 의견은 다음 업데이트에 반영돼요.",
+ "Could not send. Check your connection.": "보내지 못했어요. 연결을 확인하세요.",
+ "Tell us about bugs, ideas or anything that feels off. Only the OkToChat team reads it.": "버그, 아이디어, 어색한 점을 알려 주세요. OkToChat 팀만 읽어요."
 }
