@@ -1750,5 +1750,21 @@
  "Top friend": "சிறந்த நண்பர்",
  "Top song": "சிறந்த பாடல்",
  "Posts": "பதிவுகள்",
- "Swipe right to save, left to skip": "சேமிக்க வலப்புறம், தவிர்க்க இடப்புறம் ஸ்வைப் செய்யுங்கள்"
+ "Swipe right to save, left to skip": "சேமிக்க வலப்புறம், தவிர்க்க இடப்புறம் ஸ்வைப் செய்யுங்கள்",
+ "shook their phone": "ஃபோனை குலுக்கினார்",
+ "Shake effects": "குலுக்கல் விளைவுகள்",
+ "On": "ஆன்",
+ "Stickers": "ஸ்டிக்கர்கள்",
+ "Search stickers": "ஸ்டிக்கர்களைத் தேடு",
+ "No stickers found. Try another word.": "ஸ்டிக்கர்கள் எதுவும் கிடைக்கவில்லை. வேறு சொல்லை முயலுங்கள்.",
+ "Stickers could not load. Check your connection.": "ஸ்டிக்கர்களை ஏற்ற முடியவில்லை. இணைப்பைச் சரிபார்க்கவும்.",
+ "Open OkToChat to see what your friends post.": "நண்பர்கள் என்ன இடுகிறார்கள் என்று பார்க்க OkToChat-ஐத் திறக்கவும்.",
+ "posted something new": "புதிதாக ஒன்றை இட்டார்",
+ "chat with new messages": "புதிய செய்திகள் உள்ள அரட்டை",
+ "chats with new messages": "புதிய செய்திகள் உள்ள அரட்டைகள்",
+ "No new messages": "புதிய செய்திகள் இல்லை",
+ "Advent door": "அட்வென்ட் கதவு",
+ "tap to open": "திறக்கத் தட்டவும்",
+ "Ask OkAI": "OkAI-யிடம் கேள்",
+ "One of the first 300 people on OkToChat": "OkToChat-இன் முதல் 300 பேரில் ஒருவர்"
 }

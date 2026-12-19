@@ -1750,5 +1750,21 @@
  "Top friend": "Κορυφαίος φίλος",
  "Top song": "Κορυφαίο τραγούδι",
  "Posts": "Αναρτήσεις",
- "Swipe right to save, left to skip": "Σύρε δεξιά για αποθήκευση, αριστερά για παράλειψη"
+ "Swipe right to save, left to skip": "Σύρε δεξιά για αποθήκευση, αριστερά για παράλειψη",
+ "shook their phone": "κούνησε το κινητό",
+ "Shake effects": "Εφέ ανακίνησης",
+ "On": "Ενεργό",
+ "Stickers": "Αυτοκόλλητα",
+ "Search stickers": "Αναζήτηση αυτοκόλλητων",
+ "No stickers found. Try another word.": "Δεν βρέθηκαν αυτοκόλλητα. Δοκίμασε άλλη λέξη.",
+ "Stickers could not load. Check your connection.": "Δεν ήταν δυνατή η φόρτωση αυτοκόλλητων. Έλεγξε τη σύνδεσή σου.",
+ "Open OkToChat to see what your friends post.": "Άνοιξε το OkToChat για να δεις τι δημοσιεύουν οι φίλοι σου.",
+ "posted something new": "δημοσίευσε κάτι νέο",
+ "chat with new messages": "συνομιλία με νέα μηνύματα",
+ "chats with new messages": "συνομιλίες με νέα μηνύματα",
+ "No new messages": "Κανένα νέο μήνυμα",
+ "Advent door": "Πορτάκι ημερολογίου Αδβέντ",
+ "tap to open": "πάτησε για άνοιγμα",
+ "Ask OkAI": "Ρώτα το OkAI",
+ "One of the first 300 people on OkToChat": "Ένας από τους πρώτους 300 ανθρώπους στο OkToChat"
 }

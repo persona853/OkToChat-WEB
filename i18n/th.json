@@ -1750,5 +1750,21 @@
  "Top friend": "เพื่อนอันดับหนึ่ง",
  "Top song": "เพลงอันดับหนึ่ง",
  "Posts": "โพสต์",
- "Swipe right to save, left to skip": "ปัดขวาเพื่อบันทึก ปัดซ้ายเพื่อข้าม"
+ "Swipe right to save, left to skip": "ปัดขวาเพื่อบันทึก ปัดซ้ายเพื่อข้าม",
+ "shook their phone": "เขย่าโทรศัพท์",
+ "Shake effects": "เอฟเฟกต์เขย่า",
+ "On": "เปิด",
+ "Stickers": "สติกเกอร์",
+ "Search stickers": "ค้นหาสติกเกอร์",
+ "No stickers found. Try another word.": "ไม่พบสติกเกอร์ ลองคำอื่น",
+ "Stickers could not load. Check your connection.": "โหลดสติกเกอร์ไม่ได้ ตรวจสอบการเชื่อมต่อ",
+ "Open OkToChat to see what your friends post.": "เปิด OkToChat เพื่อดูว่าเพื่อนโพสต์อะไร",
+ "posted something new": "โพสต์สิ่งใหม่",
+ "chat with new messages": "แชทที่มีข้อความใหม่",
+ "chats with new messages": "แชทที่มีข้อความใหม่",
+ "No new messages": "ไม่มีข้อความใหม่",
+ "Advent door": "ประตูปฏิทินแอดเวนต์",
+ "tap to open": "แตะเพื่อเปิด",
+ "Ask OkAI": "ถาม OkAI",
+ "One of the first 300 people on OkToChat": "หนึ่งใน 300 คนแรกบน OkToChat"
 }

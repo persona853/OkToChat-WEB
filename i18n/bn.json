@@ -1750,5 +1750,21 @@
  "Top friend": "সেরা বন্ধু",
  "Top song": "সেরা গান",
  "Posts": "পোস্ট",
- "Swipe right to save, left to skip": "সেভ করতে ডানে, বাদ দিতে বাঁয়ে সোয়াইপ করুন"
+ "Swipe right to save, left to skip": "সেভ করতে ডানে, বাদ দিতে বাঁয়ে সোয়াইপ করুন",
+ "shook their phone": "ফোন ঝাঁকিয়েছে",
+ "Shake effects": "ঝাঁকানোর ইফেক্ট",
+ "On": "চালু",
+ "Stickers": "স্টিকার",
+ "Search stickers": "স্টিকার খুঁজুন",
+ "No stickers found. Try another word.": "কোনো স্টিকার পাওয়া যায়নি। অন্য শব্দ চেষ্টা করুন।",
+ "Stickers could not load. Check your connection.": "স্টিকার লোড করা যায়নি। আপনার সংযোগ দেখুন।",
+ "Open OkToChat to see what your friends post.": "বন্ধুরা কী পোস্ট করছে দেখতে OkToChat খুলুন।",
+ "posted something new": "নতুন কিছু পোস্ট করেছে",
+ "chat with new messages": "নতুন মেসেজসহ চ্যাট",
+ "chats with new messages": "নতুন মেসেজসহ চ্যাট",
+ "No new messages": "কোনো নতুন মেসেজ নেই",
+ "Advent door": "অ্যাডভেন্টের দরজা",
+ "tap to open": "খুলতে ট্যাপ করুন",
+ "Ask OkAI": "OkAI-কে জিজ্ঞেস করুন",
+ "One of the first 300 people on OkToChat": "OkToChat-এর প্রথম ৩০০ জনের একজন"
 }

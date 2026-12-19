@@ -1750,5 +1750,21 @@
  "Top friend": "Legjobb barát",
  "Top song": "Top dal",
  "Posts": "Posztok",
- "Swipe right to save, left to skip": "Húzd jobbra a mentéshez, balra a kihagyáshoz"
+ "Swipe right to save, left to skip": "Húzd jobbra a mentéshez, balra a kihagyáshoz",
+ "shook their phone": "megrázta a telefonját",
+ "Shake effects": "Rázás effektek",
+ "On": "Be",
+ "Stickers": "Matricák",
+ "Search stickers": "Matricák keresése",
+ "No stickers found. Try another word.": "Nincs találat. Próbálj másik szót.",
+ "Stickers could not load. Check your connection.": "Nem sikerült betölteni a matricákat. Ellenőrizd a kapcsolatot.",
+ "Open OkToChat to see what your friends post.": "Nyisd meg az OkToChatet, és nézd meg, mit posztolnak a barátaid.",
+ "posted something new": "valami újat posztolt",
+ "chat with new messages": "csevegés új üzenettel",
+ "chats with new messages": "csevegés új üzenettel",
+ "No new messages": "Nincs új üzenet",
+ "Advent door": "Adventi ablak",
+ "tap to open": "koppints a megnyitáshoz",
+ "Ask OkAI": "Kérdezd az OkAI-t",
+ "One of the first 300 people on OkToChat": "Az OkToChat első 300 felhasználójának egyike"
 }

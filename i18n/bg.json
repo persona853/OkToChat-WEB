@@ -1750,5 +1750,21 @@
  "Top friend": "Топ приятел",
  "Top song": "Топ песен",
  "Posts": "Публикации",
- "Swipe right to save, left to skip": "Плъзни надясно, за да запазиш, наляво, за да пропуснеш"
+ "Swipe right to save, left to skip": "Плъзни надясно, за да запазиш, наляво, за да пропуснеш",
+ "shook their phone": "разклати телефона си",
+ "Shake effects": "Ефекти при разклащане",
+ "On": "Вкл.",
+ "Stickers": "Стикери",
+ "Search stickers": "Търси стикери",
+ "No stickers found. Try another word.": "Няма намерени стикери. Опитай друга дума.",
+ "Stickers could not load. Check your connection.": "Стикерите не се заредиха. Провери връзката си.",
+ "Open OkToChat to see what your friends post.": "Отвори OkToChat, за да видиш какво публикуват приятелите ти.",
+ "posted something new": "публикува нещо ново",
+ "chat with new messages": "чат с нови съобщения",
+ "chats with new messages": "чата с нови съобщения",
+ "No new messages": "Няма нови съобщения",
+ "Advent door": "Адвент вратичка",
+ "tap to open": "докосни, за да отвориш",
+ "Ask OkAI": "Попитай OkAI",
+ "One of the first 300 people on OkToChat": "Един от първите 300 души в OkToChat"
 }

@@ -1750,5 +1750,21 @@
  "Top friend": "ಟಾಪ್ ಸ್ನೇಹಿತ",
  "Top song": "ಟಾಪ್ ಹಾಡು",
  "Posts": "ಪೋಸ್ಟ್‌ಗಳು",
- "Swipe right to save, left to skip": "ಉಳಿಸಲು ಬಲಕ್ಕೆ, ಬಿಟ್ಟುಬಿಡಲು ಎಡಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ"
+ "Swipe right to save, left to skip": "ಉಳಿಸಲು ಬಲಕ್ಕೆ, ಬಿಟ್ಟುಬಿಡಲು ಎಡಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ",
+ "shook their phone": "ಫೋನ್ ಅಲುಗಾಡಿಸಿದರು",
+ "Shake effects": "ಅಲುಗಾಡಿಸುವ ಎಫೆಕ್ಟ್‌ಗಳು",
+ "On": "ಆನ್",
+ "Stickers": "ಸ್ಟಿಕ್ಕರ್‌ಗಳು",
+ "Search stickers": "ಸ್ಟಿಕ್ಕರ್ ಹುಡುಕಿ",
+ "No stickers found. Try another word.": "ಯಾವುದೇ ಸ್ಟಿಕ್ಕರ್ ಸಿಗಲಿಲ್ಲ. ಬೇರೆ ಪದ ಪ್ರಯತ್ನಿಸಿ.",
+ "Stickers could not load. Check your connection.": "ಸ್ಟಿಕ್ಕರ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ.",
+ "Open OkToChat to see what your friends post.": "ಸ್ನೇಹಿತರು ಏನು ಪೋಸ್ಟ್ ಮಾಡುತ್ತಾರೆ ನೋಡಲು OkToChat ತೆರೆಯಿರಿ.",
+ "posted something new": "ಹೊಸದನ್ನು ಪೋಸ್ಟ್ ಮಾಡಿದರು",
+ "chat with new messages": "ಹೊಸ ಸಂದೇಶಗಳಿರುವ ಚಾಟ್",
+ "chats with new messages": "ಹೊಸ ಸಂದೇಶಗಳಿರುವ ಚಾಟ್‌ಗಳು",
+ "No new messages": "ಹೊಸ ಸಂದೇಶಗಳಿಲ್ಲ",
+ "Advent door": "ಅಡ್ವೆಂಟ್ ಬಾಗಿಲು",
+ "tap to open": "ತೆರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+ "Ask OkAI": "OkAI ಅನ್ನು ಕೇಳಿ",
+ "One of the first 300 people on OkToChat": "OkToChat ನ ಮೊದಲ 300 ಜನರಲ್ಲಿ ಒಬ್ಬರು"
 }

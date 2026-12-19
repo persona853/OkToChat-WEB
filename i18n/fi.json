@@ -1750,5 +1750,21 @@
  "Top friend": "Paras kaveri",
  "Top song": "Top-kappale",
  "Posts": "Julkaisut",
- "Swipe right to save, left to skip": "Pyyhkäise oikealle tallentaaksesi, vasemmalle ohittaaksesi"
+ "Swipe right to save, left to skip": "Pyyhkäise oikealle tallentaaksesi, vasemmalle ohittaaksesi",
+ "shook their phone": "ravisti puhelinta",
+ "Shake effects": "Ravistusefektit",
+ "On": "Päällä",
+ "Stickers": "Tarrat",
+ "Search stickers": "Hae tarroja",
+ "No stickers found. Try another word.": "Tarroja ei löytynyt. Kokeile toista sanaa.",
+ "Stickers could not load. Check your connection.": "Tarroja ei voitu ladata. Tarkista yhteys.",
+ "Open OkToChat to see what your friends post.": "Avaa OkToChat nähdäksesi, mitä ystäväsi julkaisevat.",
+ "posted something new": "julkaisi jotain uutta",
+ "chat with new messages": "keskustelu, jossa uusia viestejä",
+ "chats with new messages": "keskustelua, joissa uusia viestejä",
+ "No new messages": "Ei uusia viestejä",
+ "Advent door": "Joulukalenterin luukku",
+ "tap to open": "avaa napauttamalla",
+ "Ask OkAI": "Kysy OkAI:lta",
+ "One of the first 300 people on OkToChat": "Yksi OkToChatin 300 ensimmäisestä"
 }
