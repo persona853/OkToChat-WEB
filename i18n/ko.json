@@ -1825,5 +1825,14 @@
  "Create an account": "계정 만들기",
  "Monthly": "월간",
  "Yearly": "연간",
- "Cancel any time in Google Play.": "Google Play에서 언제든 해지할 수 있어요."
+ "Cancel any time in Google Play.": "Google Play에서 언제든 해지할 수 있어요.",
+ "You only need an email. You get a free name.": "이메일만 있으면 돼요. 이름은 공짜예요.",
+ "This is you": "이게 당신이에요",
+ "The app picked this name. Blame the app, or change it.": "앱이 고른 이름이에요. 앱을 탓하거나 바꾸세요.",
+ "Say hi in Global": "전체 채팅에서 인사하기",
+ "Change name": "이름 바꾸기",
+ "Who are you?": "누구세요?",
+ "Type a name, or roll until you like one.": "이름을 쓰거나 마음에 들 때까지 돌려 보세요.",
+ "Roll": "돌리기",
+ "Keep this one": "이걸로 할래요"
 }

@@ -1825,5 +1825,14 @@
  "Create an account": "Lag konto",
  "Monthly": "Månedlig",
  "Yearly": "Årlig",
- "Cancel any time in Google Play.": "Avslutt når som helst i Google Play."
+ "Cancel any time in Google Play.": "Avslutt når som helst i Google Play.",
+ "You only need an email. You get a free name.": "Du trenger bare en e-post. Navnet er gratis.",
+ "This is you": "Dette er deg",
+ "The app picked this name. Blame the app, or change it.": "Appen valgte dette navnet. Skyld på appen, eller bytt det.",
+ "Say hi in Global": "Si hei i Global",
+ "Change name": "Bytt navn",
+ "Who are you?": "Hvem er du?",
+ "Type a name, or roll until you like one.": "Skriv et navn, eller rull til du liker et.",
+ "Roll": "Rull",
+ "Keep this one": "Behold dette"
 }

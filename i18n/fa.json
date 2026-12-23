@@ -1825,5 +1825,14 @@
  "Create an account": "ساختن حساب",
  "Monthly": "ماهانه",
  "Yearly": "سالانه",
- "Cancel any time in Google Play.": "هر وقت خواستی در Google Play لغوش کن."
+ "Cancel any time in Google Play.": "هر وقت خواستی در Google Play لغوش کن.",
+ "You only need an email. You get a free name.": "فقط یک ایمیل لازم داری. اسم رایگان است.",
+ "This is you": "این تویی",
+ "The app picked this name. Blame the app, or change it.": "این اسم را برنامه انتخاب کرده. تقصیر را گردن برنامه بینداز یا عوضش کن.",
+ "Say hi in Global": "در جهانی سلام کن",
+ "Change name": "تغییر اسم",
+ "Who are you?": "تو کی هستی؟",
+ "Type a name, or roll until you like one.": "یک اسم بنویس، یا آن قدر بچرخان تا یکی را بپسندی.",
+ "Roll": "بچرخان",
+ "Keep this one": "همین خوب است"
 }

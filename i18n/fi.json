@@ -1825,5 +1825,14 @@
  "Create an account": "Luo tili",
  "Monthly": "Kuukausittain",
  "Yearly": "Vuosittain",
- "Cancel any time in Google Play.": "Peru milloin tahansa Google Playssa."
+ "Cancel any time in Google Play.": "Peru milloin tahansa Google Playssa.",
+ "You only need an email. You get a free name.": "Tarvitset vain sähköpostin. Nimen saat ilmaiseksi.",
+ "This is you": "Tämä olet sinä",
+ "The app picked this name. Blame the app, or change it.": "Sovellus valitsi tämän nimen. Syytä sovellusta tai vaihda se.",
+ "Say hi in Global": "Sano moi Yleisessä",
+ "Change name": "Vaihda nimi",
+ "Who are you?": "Kuka olet?",
+ "Type a name, or roll until you like one.": "Kirjoita nimi tai arvo, kunnes löydät mieleisen.",
+ "Roll": "Arvo",
+ "Keep this one": "Pidä tämä"
 }
