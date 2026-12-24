@@ -383,7 +383,7 @@
  "Save look": "Сачувај изглед",
  "Picture": "Слика",
  "Photo": "Фото",
- "Banner": "Насловна слика",
+ "Banner": "Банер",
  "Image": "Слика",
  "Banner colors": "Боје насловне слике",
  "Profile theme": "Тема профила",
@@ -1834,5 +1834,9 @@
  "Who are you?": "Ко си ти?",
  "Type a name, or roll until you like one.": "Упиши име или врти док ти се неко не свиди.",
  "Roll": "Заврти",
- "Keep this one": "Задржи ово"
+ "Keep this one": "Задржи ово",
+ "Ring": "Оквир",
+ "did you change your theme again": "опет нова тема",
+ "maybe. do you like it": "можда. свиђа ти се",
+ "its the fourth one today": "то је данас већ четврта"
 }
